@@ -1,47 +1,61 @@
-# Hi there, I'm Ahmed Gamal 👋  
+# Ahmed Gamal
 
-Welcome to my GitHub profile!  
-I'm a **Computer Engineering student** passionate about building scalable software, contributing to open source, and learning modern backend and full-stack development technologies.  
+Computer Engineering student at Menoufia University, focused on **Java backend development**, **C++ systems**, and building web interfaces with **HTML and CSS**. Google Summer of Code contributor with the Debian Project and AWS Certified Cloud Practitioner.
 
----
+I build REST APIs with Spring Boot and PostgreSQL, write tests, and deploy containerized applications. My projects span a medication app used by 40+ beta users, backend services, systems programming, and front-end interfaces.
 
-## 🚀 About Me  
-- 🎓 **3rd-year Computer Engineering student** at Menoufia University.  
-- 💡 **Google Summer of Code 2025 Contributor** at the Debian Project (FOSSology) — worked on backend modularization, Debian packaging, and CI/CD automation.  
-- ⚙️ **Interested In:** Backend engineering, open-source systems, and clean software architecture.  
-- 🌱 **Currently Learning:** REST APIs, Spring Boot, React, and scalable system design.  
-- 🧩 **Tech Values:** Simplicity, clean code, and continuous learning.  
-- 🎯 **Career Goal:** To become a Software Engineer specializing in backend and cloud-based systems.  
+## About me
 
----
+- **Google Summer of Code 2025 — Debian Project / FOSSology:** Packaged 29 PHP libraries for Debian, migrated the Debian build from Make to CMake, and wrote a PSR-4 autoloader for system-package installs.
+- **Dawak — Smart Medical App:** Built a Java 21 / Spring Boot backend with 157 endpoints across 36 controllers, PostgreSQL schema migrations, and Spring Security / OAuth2 authentication. Deployed with Docker on Azure VM.
+- **AWS Certified Cloud Practitioner**, with hands-on experience in Docker, GitHub Actions, Azure VM, and Linux.
+- **Bachelor of Computer Engineering — Menoufia University**, expected January 2028. Grade: Very Good.
+- Based in **Cairo, Egypt**. Interested in software engineering opportunities involving backend services, web applications, and cloud deployment.
 
-## 🛠️ Tech Stack  
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/REST%20APIs-4A90E2?style=for-the-badge" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/React-61DBFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-</p>
+## Technical skills
 
----
+| Area | Technologies |
+| --- | --- |
+| Languages | Java, C++, SQL, Python |
+| Backend | Spring Boot, Spring Data JPA, REST APIs, Spring Security, OAuth2, Flyway |
+| Frontend | HTML, CSS, CSS transitions and animations |
+| Databases | PostgreSQL, Microsoft SQL Server |
+| Cloud and delivery | Docker, GitHub Actions, Azure VM, Linux |
+| Tools | Git, Postman, OpenAPI |
+| Fundamentals | Data structures, algorithms, object-oriented programming, operating systems |
 
-## 🤝 Connect with Me  
-<p align="left">
-  <a href="https://www.linkedin.com/in/ahmed-gamal4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:Ahmed.gamal9541@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Ahmed-Gamal24"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+## Selected projects
 
----
+### [Dawak — Smart Medical App](https://github.com/Ahmed-Gamal24/smart-medication-system)
 
-⭐ *“Code for clarity, build for scalability.”*  
+**Java 21 · Spring Boot · PostgreSQL · Docker · Azure**
+
+REST backend for patients, caregivers, and doctors, with consent-based record access and 19 Flyway migrations. Includes 22 test classes running in GitHub Actions against PostgreSQL 14 and 18. Used Codex for boilerplate and verified changes through tests and manual checks.
+
+### [Library Management System](https://github.com/Ahmed-Gamal24/library-management-system)
+
+**Java · Spring Boot · Spring Data JPA**
+
+REST API with 14 endpoints for users, books, and loans, including search, pagination, global error handling, and OpenAPI documentation. Enforces book-availability and duplicate-loan rules.
+
+### [Low-Level Memory Manager](https://github.com/Ahmed-Gamal24/LowLevel-Memory-Manager)
+
+**C++**
+
+Memory manager that groups allocations by type or lifetime, with bookmark-based leak checks and signature checks to detect memory corruption.
+
+### Front-end projects
+
+HTML/CSS projects demonstrating page layouts, image presentation, form interfaces, and hover interactions. Each repository includes a screenshot and local setup instructions.
+
+| Project | Focus |
+| --- | --- |
+| [Nitro — Business Landing Page](https://github.com/Ahmed-Gamal24/nitro-landing-page) | Hero and company sections, team cards with sliding social panels, and a contact form layout |
+| [Creative Portfolio](https://github.com/Ahmed-Gamal24/creative-portfolio-html-css) | Nine-item work gallery, animated circular overlays, and a separate contact page |
+| [Shopping Store](https://github.com/Ahmed-Gamal24/shopping-store-html-css) | Product collections, category hover overlays, promotional sections, and a contact page |
+
+These are static interface projects; their READMEs describe the functionality and current limitations.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/ahmed-gamal4/) · [Email](mailto:ahmed.gamal9541@gmail.com) · [Portfolio](https://github.com/Ahmed-Gamal24/portfolio)

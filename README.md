@@ -1,61 +1,64 @@
 # Ahmed Gamal
 
-Computer Engineering student at Menoufia University, focused on **Java backend development**, **C++ systems**, and building web interfaces with **HTML and CSS**. Google Summer of Code contributor with the Debian Project and AWS Certified Cloud Practitioner.
+**Backend & Systems Engineering · Open Source**
 
-I build REST APIs with Spring Boot and PostgreSQL, write tests, and deploy containerized applications. My projects span a medication app used by 40+ beta users, backend services, systems programming, and front-end interfaces.
+I build software across the full backend lifecycle: domain modeling, API design, access control, database migrations, automated testing, and deployment. My work includes a medication platform used by **40+ beta users** and contributions to **Debian / FOSSology through Google Summer of Code 2025**.
 
-## About me
-
-- **Google Summer of Code 2025 — Debian Project / FOSSology:** Packaged 29 PHP libraries for Debian, migrated the Debian build from Make to CMake, and wrote a PSR-4 autoloader for system-package installs.
-- **Dawak — Smart Medical App:** Built a Java 21 / Spring Boot backend with 157 endpoints across 36 controllers, PostgreSQL schema migrations, and Spring Security / OAuth2 authentication. Deployed with Docker on Azure VM.
-- **AWS Certified Cloud Practitioner**, with hands-on experience in Docker, GitHub Actions, Azure VM, and Linux.
-- **Bachelor of Computer Engineering — Menoufia University**, expected January 2028. Grade: Very Good.
-- Based in **Cairo, Egypt**. Interested in software engineering opportunities involving backend services, web applications, and cloud deployment.
-
-## Technical skills
-
-| Area | Technologies |
-| --- | --- |
-| Languages | Java, C++, SQL, Python |
-| Backend | Spring Boot, Spring Data JPA, REST APIs, Spring Security, OAuth2, Flyway |
-| Frontend | HTML, CSS, CSS transitions and animations |
-| Databases | PostgreSQL, Microsoft SQL Server |
-| Cloud and delivery | Docker, GitHub Actions, Azure VM, Linux |
-| Tools | Git, Postman, OpenAPI |
-| Fundamentals | Data structures, algorithms, object-oriented programming, operating systems |
-
-## Selected projects
-
-### [Dawak — Smart Medical App](https://github.com/Ahmed-Gamal24/smart-medication-system)
-
-**Java 21 · Spring Boot · PostgreSQL · Docker · Azure**
-
-REST backend for patients, caregivers, and doctors, with consent-based record access and 19 Flyway migrations. Includes 22 test classes running in GitHub Actions against PostgreSQL 14 and 18. Used Codex for boilerplate and verified changes through tests and manual checks.
-
-### [Library Management System](https://github.com/Ahmed-Gamal24/library-management-system)
-
-**Java · Spring Boot · Spring Data JPA**
-
-REST API with 14 endpoints for users, books, and loans, including search, pagination, global error handling, and OpenAPI documentation. Enforces book-availability and duplicate-loan rules.
-
-### [Low-Level Memory Manager](https://github.com/Ahmed-Gamal24/LowLevel-Memory-Manager)
-
-**C++**
-
-Memory manager that groups allocations by type or lifetime, with bookmark-based leak checks and signature checks to detect memory corruption.
-
-### Front-end projects
-
-HTML/CSS projects demonstrating page layouts, image presentation, form interfaces, and hover interactions. Each repository includes a screenshot and local setup instructions.
-
-| Project | Focus |
-| --- | --- |
-| [Nitro — Business Landing Page](https://github.com/Ahmed-Gamal24/nitro-landing-page) | Hero and company sections, team cards with sliding social panels, and a contact form layout |
-| [Creative Portfolio](https://github.com/Ahmed-Gamal24/creative-portfolio-html-css) | Nine-item work gallery, animated circular overlays, and a separate contact page |
-| [Shopping Store](https://github.com/Ahmed-Gamal24/shopping-store-html-css) | Product collections, category hover overlays, promotional sections, and a contact page |
-
-These are static interface projects; their READMEs describe the functionality and current limitations.
-
-## Connect
+My strongest experience is in **Java, Spring Boot, PostgreSQL, and Linux**, complemented by C++ systems projects and application interface development.
 
 [LinkedIn](https://www.linkedin.com/in/ahmed-gamal4/) · [Email](mailto:ahmed.gamal9541@gmail.com) · [Portfolio](https://github.com/Ahmed-Gamal24/portfolio)
+
+## Engineering work
+
+### Dawak — Medication Management Platform
+
+Built and deployed the backend for a medication app supporting patients, caregivers, and doctors. The work covers the application’s data model, security boundaries, API behavior, and deployment on Azure.
+
+- **Access control:** Implemented Spring Security / OAuth2 authentication and consent-based access to patient records.
+- **Data integrity:** Managed PostgreSQL schema changes through 19 Flyway migrations.
+- **Verification:** Developed automated tests covering backend behavior, with GitHub Actions configured to run against PostgreSQL 14 and 18.
+- **Deployment:** Containerized the backend with Docker and deployed it on an Azure VM for a beta used by 40+ users.
+
+**Java 21 · Spring Boot · PostgreSQL · Spring Security · Flyway · Docker · Azure · GitHub Actions**
+
+[Source code](https://github.com/Ahmed-Gamal24/smart-medication-system) · [Android beta](https://ahmed-gamal24.github.io/dawak-app/) · [Technical documentation](https://github.com/Ahmed-Gamal24/smart-medication-system/blob/main/docs/README.md)
+
+### Google Summer of Code 2025 — Debian / FOSSology
+
+Worked on adapting FOSSology’s build and dependency setup for Debian packaging, replacing bundled PHP dependencies with system packages.
+
+- Packaged **29 PHP libraries** and filed the corresponding Intent to Package reports on Debian BTS.
+- Migrated the Debian packaging build from Make to **CMake**.
+- Implemented a **PSR-4 autoloader** to support system-package installations without Composer’s autoloader.
+- Verified package builds and installation in clean Docker containers, and documented the build, installation, and troubleshooting workflow.
+
+[Project report](https://github.com/Ahmed-Gamal24/GSoC2025) · [Submitted merge request](https://salsa.debian.org/fossology-team/fossology/-/merge_requests/31)
+
+## Further work
+
+| Project | Engineering focus |
+| --- | --- |
+| [Low-Level Memory Manager](https://github.com/Ahmed-Gamal24/LowLevel-Memory-Manager) | C++ allocation tracking, lifetime-based grouping, bookmark-based leak detection, and corruption checks |
+| [Soccer Game AI](https://github.com/Ahmed-Gamal24/Soccer-Game-AI) | C++ / SDL2 simulation with finite state machines for player and goalkeeper behavior, following Buckland’s game AI architecture |
+| [Library Management System](https://github.com/Ahmed-Gamal24/library-management-system) | Spring Boot REST API with search, pagination, validation, documented endpoints, and borrowing rules |
+
+<details>
+<summary>Earlier front-end projects</summary>
+
+HTML/CSS implementations exploring interface layout and visual interactions:
+
+- [Nitro — Business Landing Page](https://github.com/Ahmed-Gamal24/nitro-landing-page)
+- [Creative Portfolio](https://github.com/Ahmed-Gamal24/creative-portfolio-html-css)
+- [Shopping Store](https://github.com/Ahmed-Gamal24/shopping-store-html-css)
+
+</details>
+
+## Technical foundation
+
+- **Backend:** Java, Spring Boot, Spring Data JPA, REST APIs, Spring Security, OAuth2
+- **Data:** PostgreSQL, Microsoft SQL Server, SQL, Flyway
+- **Systems:** C++, Linux, memory management, object-oriented design
+- **Delivery:** Docker, GitHub Actions, Azure VM, Git, OpenAPI, Postman
+- **Interfaces:** HTML, CSS
+
+**AWS Certified Cloud Practitioner** · Computer Engineering at Menoufia University, expected January 2028 · Cairo, Egypt
